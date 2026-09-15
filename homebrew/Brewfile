@@ -2,7 +2,6 @@
 # Taps (Third-party repositories)
 # ==============================================================================
 tap "atlassian/acli"
-tap "cirruslabs/cli"
 
 # ==============================================================================
 # Brews (CLI Tools & Binaries)
@@ -38,7 +37,6 @@ brew "ripgrep"
 brew "ruff"
 brew "shellcheck"
 brew "stylua"
-brew "tart"
 brew "tmux"
 brew "tree"
 brew "ttyd"
