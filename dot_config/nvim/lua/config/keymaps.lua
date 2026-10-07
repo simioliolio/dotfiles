@@ -1,0 +1,5 @@
+-- Keymaps are loaded on VeryLazy, after LazyVim's defaults are installed.
+--
+-- Intentionally empty: we're adopting LazyVim's keymaps.
+-- Reference: https://github.com/LazyVim/LazyVim/blob/main/lua/lazyvim/config/keymaps.lua
+-- Put personal overrides here, or in a file under lua/plugins/.

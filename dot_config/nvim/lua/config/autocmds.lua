@@ -1,0 +1,5 @@
+-- Autocmds are loaded on VeryLazy, after LazyVim's defaults are installed.
+--
+-- Intentionally empty for now. Add own autocmds with vim.api.nvim_create_autocmd.
+-- LazyVim's defaults use the "lazyvim_" augroup prefix and can be removed with
+-- vim.api.nvim_del_augroup_by_name("lazyvim_...").
