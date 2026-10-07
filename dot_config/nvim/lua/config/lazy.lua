@@ -29,6 +29,7 @@ require("lazy").setup({
     { import = "lazyvim.plugins.extras.editor.illuminate" }, -- highlight same-word refs
     { import = "lazyvim.plugins.extras.dap.core" },          -- debugger
     { import = "lazyvim.plugins.extras.lang.python" },       -- pyright/ruff + dap-python + neotest
+    { import = "lazyvim.plugins.extras.lang.rust" },         -- rustaceanvim/rust-analyzer + crates.nvim
     { import = "lazyvim.plugins.extras.lang.kotlin" },       -- kotlin_language_server
     { import = "lazyvim.plugins.extras.util.chezmoi" },      -- :ChezmoiEdit + chezmoi picker
     -- Our own plugins / overrides.

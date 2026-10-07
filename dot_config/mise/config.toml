@@ -1,7 +1,7 @@
 [tools]
 python = "3.12"
 java = "21"
-rust = "1.94.0"
+rust = { version = "1.94.0", components = ["rust-analyzer"] }
 zig = "0.15.2"
 
 [settings]
