@@ -103,6 +103,11 @@ if command -v mise &> /dev/null; then
   eval "$(mise activate zsh)"
 fi
 
+# ==============================================================================
+# 8. Tune
+# ==============================================================================
+SPT_TUNE_DURING_BAZEL=1
+
 # Android SDK (added by spt tune)
 export ANDROID_HOME="/Users/shaycock/Library/Android/sdk"
 export PATH="$ANDROID_HOME/platform-tools:$ANDROID_HOME/tools/bin:$PATH"
