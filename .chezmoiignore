@@ -1,0 +1,2 @@
+# lazy.nvim owns this file at runtime; chezmoi tracking it only causes churn.
+.config/nvim/lazy-lock.json
