@@ -10,8 +10,9 @@ vim.o.tabstop = 2
 vim.o.softtabstop = 2
 vim.o.shiftwidth = 2
 
--- Clipboard. LazyVim defers enabling this until after startup for speed.
-vim.o.clipboard = "unnamed" -- OSX
+-- Clipboard: LazyVim sets `unnamedplus` itself (and leaves it empty over SSH so
+-- OSC 52 isn't clobbered), then defers the actual pbcopy/xsel work until after
+-- startup. Nothing to override here.
 
 -- Line numbers. LazyVim enables relativenumber by default; turning it off to
 -- keep absolute numbers only.
