@@ -66,10 +66,6 @@ nv() {
   command nvim "$@"
 }
 
-realwhich () {
-	PATH="${PATH#/opt/spotify-devex/bin:}" which "$1"
-}
-
 # ==============================================================================
 # 7. Plugins & Prompt (via Homebrew)
 # ==============================================================================
@@ -113,7 +109,6 @@ export ANDROID_HOME="/Users/shaycock/Library/Android/sdk"
 export PATH="$ANDROID_HOME/platform-tools:$ANDROID_HOME/tools/bin:$PATH"
 
 export PATH="$HOME/.local/bin:$PATH"
-export PATH=/opt/spotify-devex/bin:$PATH
 
 # nvm (managed by Spotify bootstrap)
 export NVM_DIR="/Users/shaycock/.nvm"
