@@ -10,7 +10,6 @@ return {
     lint.linters_by_ft = {
       kotlin = { "ktlint" },
       lua = { "luacheck" },
-      nix = { "nix" },
       sh = { "shellcheck" },
       yaml = { "yamllint" },
     }
