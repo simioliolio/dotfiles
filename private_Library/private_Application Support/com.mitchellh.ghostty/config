@@ -1,4 +1,9 @@
 keybind = shift+enter=text:\n
+# Deliver Option as Alt (ESC-prefixed) rather than macOS special characters,
+# so Option+h reaches nvim as <a-h> - the Snacks picker's toggle_hidden key.
+# Already the default on U.S. Standard/International layouts; set explicitly
+# for clarity and for non-US layouts.
+macos-option-as-alt = true
 
 background-opacity = 1.0
 background-blur = false
